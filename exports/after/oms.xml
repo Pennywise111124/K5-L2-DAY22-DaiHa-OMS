@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="d22_wb01.jpg" width="960" height="640">
+    <box label="person" source="file" occluded="0" xtl="155.00" ytl="95.00" xbr="435.00" ybr="580.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="1" name="d22_wb02.jpg" width="960" height="640">
+    <box label="person" source="file" occluded="0" xtl="540.00" ytl="97.00" xbr="815.00" ybr="630.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="2" name="d22_wb03.jpg" width="960" height="640">
+    <box label="person" source="file" occluded="0" xtl="134.00" ytl="59.00" xbr="505.00" ybr="632.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="person" source="file" occluded="0" xtl="435.00" ytl="66.00" xbr="858.00" ybr="633.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="3" name="d22_wb04.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="25.00" ytl="140.00" xbr="395.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="person" source="file" occluded="0" xtl="75.00" ytl="212.00" xbr="329.00" ybr="602.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+  </image>
+  <image id="4" name="d22_wb05.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="70.00" ytl="160.00" xbr="430.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="person" source="manual" occluded="1" xtl="132.00" ytl="378.80" xbr="330.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+  </image>
+  <image id="5" name="d22_wb06.jpg" width="960" height="640">
+    <box label="child_seat" source="manual" occluded="0" xtl="137.40" ytl="207.50" xbr="405.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="6" name="d22_wb07.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="70.00" ytl="330.00" xbr="390.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="7" name="d22_wb08.jpg" width="960" height="640">
+    <box label="person" source="manual" occluded="0" xtl="124.00" ytl="228.70" xbr="352.00" ybr="595.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="child_seat" source="file" occluded="0" xtl="130.00" ytl="212.00" xbr="402.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="536.00" ytl="173.30" xbr="805.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="8" name="d22_wb09.jpg" width="960" height="640">
+    <box label="child_seat" source="manual" occluded="0" xtl="62.00" ytl="337.20" xbr="385.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="person" source="file" occluded="0" xtl="547.00" ytl="140.00" xbr="959.00" ybr="634.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="9" name="d22_wb10.jpg" width="960" height="640">
+    <box label="item" source="manual" occluded="0" xtl="578.50" ytl="379.80" xbr="752.50" ybr="533.50" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+    <box label="item" source="manual" occluded="0" xtl="150.00" ytl="310.00" xbr="389.10" ybr="525.50" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="10" name="d22_wb11.jpg" width="960" height="640">
+    <box label="person" source="manual" occluded="0" xtl="441.00" ytl="72.00" xbr="836.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+    <box label="person" source="file" occluded="0" xtl="48.00" ytl="30.00" xbr="428.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="11" name="d22_wb12.jpg" width="960" height="640">
+    <box label="item" source="file" occluded="0" xtl="552.00" ytl="357.00" xbr="800.00" ybr="598.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+    <box label="person" source="file" occluded="0" xtl="120.00" ytl="169.00" xbr="419.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="12" name="d22_wb13.jpg" width="960" height="640">
+    <box label="person" source="manual" occluded="1" xtl="162.70" ytl="380.20" xbr="343.70" ybr="604.50" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">unknown</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="child_seat" source="file" occluded="0" xtl="0.00" ytl="355.00" xbr="392.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="item" source="file" occluded="0" xtl="552.00" ytl="357.00" xbr="800.00" ybr="598.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+  </image>
+  <image id="13" name="d22_wb14.jpg" width="960" height="640">
+    <box label="person" source="manual" occluded="0" xtl="118.00" ytl="121.90" xbr="430.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="14" name="d22_wb15.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="550.00" ytl="210.00" xbr="830.00" ybr="635.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+    <box label="person" source="file" occluded="0" xtl="0.00" ytl="208.00" xbr="437.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">unknown</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="598.00" ytl="218.00" xbr="831.00" ybr="584.90" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+  </image>
+  <image id="15" name="d22_wb16.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="550.00" ytl="155.00" xbr="830.00" ybr="635.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+    <box label="item" source="file" occluded="0" xtl="185.00" ytl="348.00" xbr="392.00" ybr="600.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="16" name="d22_wb17.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="25.00" ytl="165.00" xbr="395.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="person" source="file" occluded="0" xtl="77.00" ytl="280.00" xbr="330.00" ybr="605.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="child_seat" source="file" occluded="0" xtl="550.00" ytl="170.00" xbr="830.00" ybr="635.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+  </image>
+  <image id="17" name="d22_wb18.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="565.00" ytl="160.00" xbr="860.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+    <box label="child_seat" source="file" occluded="0" xtl="70.00" ytl="325.00" xbr="375.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="111.80" ytl="382.30" xbr="330.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+  </image>
+  <image id="18" name="d22_wb19.jpg" width="960" height="640">
+    <box label="person" source="file" occluded="0" xtl="531.00" ytl="65.00" xbr="959.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+    <box label="item" source="file" occluded="0" xtl="165.00" ytl="355.00" xbr="392.00" ybr="570.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="19" name="d22_wb20.jpg" width="960" height="640">
+    <box label="child_seat" source="file" occluded="0" xtl="550.00" ytl="210.00" xbr="830.00" ybr="632.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="600.00" ytl="227.00" xbr="814.20" ybr="580.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="child_seat" source="manual" occluded="0" xtl="67.20" ytl="325.40" xbr="390.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+</annotations>

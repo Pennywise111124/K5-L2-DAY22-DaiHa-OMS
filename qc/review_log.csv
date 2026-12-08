@@ -1,0 +1,25 @@
+image,issue,status,reason,reviewer
+d22_wb11.jpg,"Prelabel: person S1 (E_SEAT_LAYOUT), camera không thấy hàng trước",fixed,"Hông nằm bên trái ảnh, sửa thành S3",Đỗ Thị Huyền
+d22_wb11.jpg,Prelabel thiếu person bên phải ảnh,fixed,"Thêm person S5, adult, not_fastened",Đỗ Thị Huyền
+d22_wb12.jpg,Prelabel gán hộp các-tông thành person S5,fixed,Đổi lớp thành item S5,Đỗ Thị Huyền
+d22_wb12.jpg,Prelabel: person S3 thiếu belt (E_SCHEMA),fixed,"Không thấy dây chéo vai-hông, gán not_fastened",Đỗ Thị Huyền
+d22_wb13.jpg,Prelabel thiếu em bé trong ghế sơ sinh S3,fixed,"Thêm person child, can_review, occluded",Đỗ Thị Huyền
+d22_wb14.jpg,Prelabel có hai box person trùng S3 (R_DUP_SEAT),fixed,"Ảnh chỉ có một người, xóa box trùng",Đỗ Thị Huyền
+d22_wb15.jpg,Prelabel: trẻ trên ghế trẻ S5 gán age=adult,fixed,"Đổi thành child, bật can_review",Đỗ Thị Huyền
+d22_wb16.jpg,Prelabel gán vali S3 thành person,fixed,Đổi lớp thành item S3,Đỗ Thị Huyền
+d22_wb17.jpg,Prelabel thiếu trẻ trên ghế trẻ S3,fixed,"Thêm person child, can_review",Đỗ Thị Huyền
+d22_wb18.jpg,Prelabel thiếu em bé trong ghế sơ sinh S3,fixed,"Thêm person child, can_review, occluded",Đỗ Thị Huyền
+d22_wb19.jpg,"Prelabel gán ba lô S3 thành person, thiếu belt (E_SCHEMA)",fixed,Đổi lớp thành item S3,Đỗ Thị Huyền
+d22_wb20.jpg,Prelabel thiếu trẻ trên ghế trẻ S5,fixed,"Thêm person child, can_review",Đỗ Thị Huyền
+d22_wb11.jpg,Bản nháp AI có item S5 (vật xám trên tay người S5),confirmed,Bản before và lượt 2 đều không gán item này; giữ không gán,Đỗ Thị Huyền
+d22_wb18.jpg,child_seat S5 nằm trong vùng rất tối,confirmed,"Tăng sáng thấy ghế trẻ cao lưng, không có người",Đỗ Thị Huyền
+d22_wb10.jpg,"item S5 là vật tròn trong ảnh tối, chưa rõ loại",confirmed,"Vật rời đặt trên ghế, không phải bộ phận xe",Đỗ Thị Huyền
+d22_wb03.jpg,Person S3 dáng nhỏ nhưng ngồi ghế thường,confirmed,"Guideline chỉ gán child khi ngồi ghế trẻ; giữ adult, giữ can_review để Coach xem",Đỗ Thị Huyền
+d22_wb13.jpg,"Lượt 2: belt em bé là unknown, bản before là not_fastened",fixed,"Ngực em bé bị chăn che và ảnh tối, thiếu bằng chứng; sửa thành unknown",Nguyễn Văn Đại
+d22_wb15.jpg,"Lượt 2: belt person S3 là unknown, bản before là not_fastened",fixed,"Người cúi gập, chỉ thấy lưng, không thấy vùng vai-hông; sửa thành unknown",Nguyễn Văn Đại
+d22_wb11.jpg,"Lượt 2 bật occluded cho hai person, bản before để 0",ignored,"Phần thiếu là do mép ảnh cắt, không có vật che; giữ occluded=0",Đỗ Thị Huyền
+d22_wb13.jpg,"Lượt 2 bật occluded cho child_seat S3, bản before để 0",ignored,"Ghế bị mép ảnh cắt, phần thấy được không bị che; giữ occluded=0",Đỗ Thị Huyền
+d22_wb15.jpg,"Lượt 2 bật occluded cho person S3 và child_seat S5, bản before để 0",ignored,Không có vật che đáng kể phần nhìn thấy; giữ occluded=0,Đỗ Thị Huyền
+d22_wb17.jpg,"Lượt 2 bật occluded cho child_seat S3, bản before để 0",ignored,"Trẻ ngồi trong ghế là bình thường, không tính là che ghế; giữ occluded=0",Đỗ Thị Huyền
+d22_wb13.jpg,"Pose em bé: lượt 2 có 6 điểm visible, bản before 2 (R_SCOPE)",open,"Ảnh rất tối, khuỷu và cổ tay khó đặt trong sai số 5 px; giữ bản before là UNCERTAIN_SCOPE, chờ Coach",Nguyễn Văn Đại
+d22_wb01.jpg,Pose S3 chỉ 3/17 điểm visible (R_SCOPE),confirmed,"Ảnh rất tối, đầu cúi; giữ skeleton là UNCERTAIN_SCOPE",Đỗ Thị Huyền

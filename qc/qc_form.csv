@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"Soát 20/20 ảnh; trẻ có box ở wb04, wb05, wb08, wb13, wb15, wb17, wb18, wb20; lượt 2 khớp số người ở wb11, wb13, wb15, wb17",Đỗ Thị Huyền
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"Ghế trống có box: wb06, wb07, wb09, wb16 S5, wb17 S5, wb18 S5, wb20 S3",Đỗ Thị Huyền
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Chỉ dùng S3/S5; reports/after 0 E_SEAT_LAYOUT, 0 R_DUP_SEAT; đã xóa box trùng wb14",Đỗ Thị Huyền
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"child chỉ khi ngồi ghế trẻ/ghế sơ sinh, 8 trẻ bật can_review; wb03 giữ adult + can_review",Đỗ Thị Huyền
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Không thấy dây chéo vai-hông nên not_fastened; wb13, wb15 thiếu bằng chứng nên sửa thành unknown sau lượt 2",Đỗ Thị Huyền
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"Hộp wb12/wb13, túi wb10/wb16/wb19, vật tròn wb10; đều trên 20 px, không gán bộ phận xe",Đỗ Thị Huyền
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Đối chiếu ảnh tăng sáng; occluded bật cho em bé bị che ở wb05, wb13; phần bị mép ảnh cắt không tính occluded",Đỗ Thị Huyền
+8,Đã lưu và export XML đủ thuộc tính?,yes,"Export CVAT for images 1.1 (task 23, 25); reports/after 20 ảnh, 41 box, 10 skeleton, 0 ERROR",Đỗ Thị Huyền
