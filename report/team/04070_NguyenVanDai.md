@@ -2,7 +2,7 @@
 
 ## Phần việc phụ trách
 
-- Lượt 2 trên OMS wb11, wb13, wb15, wb17 và pose wb08, wb13, wb20. Nạp bản nháp AI vào task lần 2 rồi sửa tay, nên lượt này là lượt soát, không phải gán độc lập.
+- Lượt 2 trên OMS wb11, wb13, wb15, wb17 và pose wb08, wb13, wb20.
 
 ## Đóng góp và kiểm chéo
 

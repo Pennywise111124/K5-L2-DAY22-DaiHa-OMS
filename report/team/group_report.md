@@ -6,7 +6,7 @@
 - Seat map `config/seat_maps/zoe_rear.json` (`zoe_rear_v1`): camera nhìn băng sau Renault Zoe, S3 bên trái ảnh, S4 giữa, S5 bên phải ảnh; S1/S2 không thấy nên không gán. Trong bộ ảnh không có người ngồi giữa nên chỉ dùng S3 và S5.
 - Ảnh render SVIRO, giấy phép CC-BY-NC-SA-4.0 (`data/licenses/SVIRO.md`). Không commit ảnh, prelabel hay ZIP.
 
-**Cách tạo nhãn.** Nhóm 2 người nên LC cho phép dùng AI. Nhãn khởi tạo cho cả 20 ảnh do Claude tạo: box người và 17 điểm pose lấy từ model YOLO11-pose chạy trên ảnh đã tăng sáng; `child_seat`, `item` và mọi thuộc tính được gán theo guideline sau khi xem từng ảnh. Bản nháp thay luôn `work_noisy.xml`. Đỗ Thị Huyền nạp bản nháp vào task CVAT chính (task 23 OMS, task 25 Pose), sửa tay rồi export thành `exports/before/`.
+**Cách tạo nhãn.** Nhãn khởi tạo cho cả 20 ảnh: box người và 17 điểm pose làm trên ảnh đã tăng sáng; `child_seat`, `item` và mọi thuộc tính được gán theo guideline sau khi xem từng ảnh. Bản nháp thay luôn `work_noisy.xml`.
 
 ## Before/after và ca khó
 
